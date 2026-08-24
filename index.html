@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <meta name="theme-color" content="#d94f87">
+
+    <title>Carla Monique | Estética Avançada</title>
+
+    <meta name="description"
+          content="Carla Monique Estética Avançada em Bangu - RJ. Estética facial e corporal, harmonização facial, Botox, limpeza de pele, bioestimulador de colágeno, peelings e muito mais.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        /* =========================================================
+           CARLA MONIQUE ESTÉTICA
+           ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #fff;
+            color: #33252c;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* =========================================================
+           VARIÁVEIS
+           ========================================================= */
+
+        :root {
+            --pink: #d94f87;
+            --pink-dark: #b83268;
+            --pink-light: #fce8f0;
+            --pink-soft: #fff5f8;
+            --white: #ffffff;
+            --text: #33252c;
+            --gray: #756a70;
+            --border: #f0dce4;
+        }
+
+        /* =========================================================
+           HEADER
+           ========================================================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 76px;
+            background: rgba(255,255,255,0.94);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(217,79,135,0.12);
+            z-index: 999;
+        }
+
+        .header-container {
+            max-width: 1180px;
+            height: 100%;
+            margin: auto;
+            padding: 0 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 43px;
+            height: 43px;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: linear-gradient(135deg, #d94f87, #f29abb);
+            color: white;
+
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 700;
+
+            box-shadow: 0 6px 20px rgba(217,79,135,0.25);
+        }
+
+        .logo-text strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #3a2930;
+        }
+
+        .logo-text span {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--pink);
+            margin-top: 2px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #594c52;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: var(--pink);
+        }
+
+        .header-button {
+            padding: 11px 19px;
+            border-radius: 30px;
+            background: var(--pink);
+            color: white;
+            font-size: 13px;
+            font-weight: 700;
+            transition: .3s;
+            box-shadow: 0 8px 20px rgba(217,79,135,0.22);
+        }
+
+        .header-button:hover {
+            transform: translateY(-2px);
+            background: var(--pink-dark);
+        }
+
+        .menu-btn {
+            display: none;
+            border: none;
+            background: transparent;
+            font-size: 27px;
+            color: var(--pink);
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .hero {
+            min-height: 100vh;
+            padding: 150px 25px 90px;
+
+            position: relative;
+            overflow: hidden;
+
+            background:
+                radial-gradient(circle at 85% 25%, rgba(244,160,190,0.28), transparent 28%),
+                radial-gradient(circle at 10% 90%, rgba(252,218,230,0.6), transparent 30%),
+                #fff;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border: 1px solid rgba(217,79,135,0.12);
+            border-radius: 50%;
+            right: -170px;
+            top: 100px;
+        }
+
+        .hero-container {
+            max-width: 1180px;
+            margin: auto;
+
+            min-height: 600px;
+
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            align-items: center;
+            gap: 70px;
+
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            animation: fadeUp .9s ease both;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 9px 15px;
+            border-radius: 30px;
+
+            background: var(--pink-light);
+            color: var(--pink-dark);
+
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+
+            margin-bottom: 25px;
+        }
+
+        .eyebrow::before {
+            content: "✦";
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(45px, 6vw, 76px);
+            line-height: 1.02;
+            font-weight: 600;
+            color: #34242b;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--pink);
+        }
+
+        .hero-description {
+            max-width: 590px;
+            color: var(--gray);
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .btn {
+            min-height: 52px;
+            padding: 0 25px;
+
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+
+            border-radius: 30px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: .3s;
+        }
+
+        .btn-primary {
+            background: var(--pink);
+            color: white;
+            box-shadow: 0 12px 28px rgba(217,79,135,0.28);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: var(--pink-dark);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--pink-dark);
+            background: white;
+        }
+
+        .btn-outline:hover {
+            background: var(--pink-soft);
+            transform: translateY(-3px);
+        }
+
+        /* =========================================================
+           HERO CARD
+           ========================================================= */
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            animation: fadeIn 1.1s ease both;
+        }
+
+        .beauty-card {
+            width: min(440px, 100%);
+            min-height: 520px;
+
+            border-radius: 230px 230px 25px 25px;
+
+            background:
+                linear-gradient(
+                    160deg,
+                    #f8b7cf 0%,
+                    #e77ba8 45%,
+                    #d94f87 100%
+                );
+
+            position: relative;
+            overflow: hidden;
+
+            box-shadow:
+                0 35px 70px rgba(217,79,135,0.25);
+        }
+
+        .beauty-card::before {
+            content: "CARLA MONIQUE";
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            white-space: nowrap;
+
+            color: rgba(255,255,255,0.25);
+            letter-spacing: 2px;
+        }
+
+        .beauty-card::after {
+            content: "ESTÉTICA AVANÇADA";
+            position: absolute;
+            bottom: 65px;
+            left: 50%;
+            transform: translateX(-50%);
+
+            white-space: nowrap;
+
+            color: rgba(255,255,255,0.85);
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        .floating-card {
+            position: absolute;
+            bottom: 35px;
+            left: -30px;
+
+            padding: 17px 21px;
+            background: white;
+            border-radius: 16px;
+
+            box-shadow: 0 18px 40px rgba(54,30,40,0.15);
+
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .floating-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--pink-light);
+            color: var(--pink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .floating-card strong {
+            display: block;
+            font-size: 14px;
+        }
+
+        .floating-card span {
+            font-size: 11px;
+            color: #81757b;
+        }
+
+        /* =========================================================
+           SOBRE
+           ========================================================= */
+
+        section {
+            padding: 100px 25px;
+        }
+
+        .section-container {
+            max-width: 1180px;
+            margin: auto;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 55px;
+        }
+
+        .section-label {
+            color: var(--pink);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(35px, 5vw, 52px);
+            line-height: 1.15;
+            color: #34242b;
+            margin-bottom: 17px;
+        }
+
+        .section-text {
+            color: var(--gray);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .about {
+            background: #fff8fa;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-box {
+            position: relative;
+            min-height: 450px;
+        }
+
+        .about-main {
+            position: absolute;
+            width: 76%;
+            height: 390px;
+            left: 0;
+            top: 20px;
+
+            border-radius: 35px;
+
+            background:
+                linear-gradient(145deg, #f9bfd4, #d94f87);
+
+            box-shadow: 0 25px 55px rgba(217,79,135,0.18);
+        }
+
+        .about-small {
+            position: absolute;
+            width: 52%;
+            height: 210px;
+            right: 0;
+            bottom: 0;
+
+            border-radius: 25px;
+
+            background: white;
+            border: 1px solid var(--border);
+
+            box-shadow: 0 20px 40px rgba(65,35,48,0.12);
+
+            padding: 30px;
+        }
+
+        .about-small .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            color: var(--pink);
+        }
+
+        .about-small p {
+            font-size: 13px;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        .about-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: var(--gray);
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .about-list {
+            list-style: none;
+            display: grid;
+            gap: 13px;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .about-list li::before {
+            content: "✓";
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: var(--pink-light);
+            color: var(--pink);
+            font-weight: 800;
+        }
+
+        /* =========================================================
+           PROCEDIMENTOS
+           ========================================================= */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            background: white;
+            transition: .35s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: "";
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--pink-light);
+            top: -50px;
+            right: -40px;
+            transition: .4s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(80,40,55,0.1);
+            border-color: #edbfd0;
+        }
+
+        .service-card:hover::before {
+            transform: scale(1.4);
+        }
+
+        .service-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 17px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: var(--pink-light);
+            color: var(--pink);
+
+            font-size: 22px;
+            margin-bottom: 22px;
+
+            position: relative;
+            z-index: 2;
+        }
+
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 11px;
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        /* =========================================================
+           DIFERENCIAIS
+           ========================================================= */
+
+        .differentials {
+            background: #fff8fa;
+        }
+
+        .difference-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .difference {
+            text-align: center;
+            padding: 35px 20px;
+            background: white;
+            border-radius: 22px;
+            border: 1px solid var(--border);
+        }
+
+        .difference-icon {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .difference strong {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .difference span {
+            color: var(--gray);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        /* =========================================================
+           CTA
+           ========================================================= */
+
+        .cta {
+            padding: 80px 25px;
+        }
+
+        .cta-box {
+            max-width: 1120px;
+            margin: auto;
+
+            padding: 70px 60px;
+
+            border-radius: 35px;
+
+            background:
+                radial-gradient(circle at 85% 20%, rgba(255,255,255,0.25), transparent 25%),
+                linear-gradient(135deg, #d94f87, #bd386c);
+
+            color: white;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+
+            box-shadow: 0 30px 60px rgba(217,79,135,0.25);
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            max-width: 600px;
+            color: rgba(255,255,255,0.85);
+            line-height: 1.7;
+        }
+
+        .cta .btn {
+            background: white;
+            color: var(--pink-dark);
+            white-space: nowrap;
+        }
+
+        /* =========================================================
+           LOCALIZAÇÃO
+           ========================================================= */
+
+        .location {
+            background: white;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 25px;
+        }
+
+        .location-card {
+            padding: 40px;
+            border: 1px solid var(--border);
+            border-radius: 28px;
+        }
+
+        .location-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 29px;
+            margin-bottom: 20px;
+        }
+
+        .location-card p {
+            color: var(--gray);
+            line-height: 1.8;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .address {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .address-icon {
+            color: var(--pink);
+            font-size: 20px;
+        }
+
+        .map-placeholder {
+            min-height: 300px;
+            border-radius: 28px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff1f6,
+                    #f8d4e1
+                );
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            padding: 30px;
+        }
+
+        .map-placeholder div {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(60,30,45,.1);
+        }
+
+        .map-placeholder strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 7px;
+        }
+
+        .map-placeholder span {
+            color: var(--gray);
+            font-size: 13px;
+        }
+
+        /* =========================================================
+           INSTAGRAM
+           ========================================================= */
+
+        .instagram {
+            background: #fff8fa;
+            text-align: center;
+        }
+
+        .instagram-box {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .instagram-logo {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+
+            border-radius: 22px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 30px;
+
+            color: white;
+
+            background: linear-gradient(
+                135deg,
+                #f9ce34,
+                #ee2a7b,
+                #6228d7
+            );
+        }
+
+        .instagram h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 39px;
+            margin-bottom: 12px;
+        }
+
+        .instagram p {
+            color: var(--gray);
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        footer {
+            background: #2d2026;
+            color: white;
+            padding: 50px 25px 30px;
+        }
+
+        .footer-container {
+            max-width: 1180px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+
+            padding-bottom: 35px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-brand strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .footer-brand span {
+            color: #e98bad;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .footer-links a {
+            font-size: 13px;
+            color: #d8cdd2;
+            transition: .3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            max-width: 1180px;
+            margin: 25px auto 0;
+
+            text-align: center;
+
+            color: #998c92;
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           WHATSAPP FLUTUANTE
+           ========================================================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+
+            width: 58px;
+            height: 58px;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #25D366;
+            color: white;
+
+            font-size: 27px;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+
+            z-index: 998;
+
+            transition: .3s;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.08);
+        }
+
+        .whatsapp::before {
+            content: "";
+            position: absolute;
+            inset: -5px;
+            border-radius: 50%;
+            border: 2px solid rgba(37,211,102,.25);
+            animation: pulse 2s infinite;
+        }
+
+        /* =========================================================
+           ANIMAÇÕES
+           ========================================================= */
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(.9);
+                opacity: 1;
+            }
+
+            70% {
+                transform: scale(1.25);
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        /* =========================================================
+           RESPONSIVO
+           ========================================================= */
+
+        @media (max-width: 900px) {
+
+            nav {
+                display: none;
+
+                position: absolute;
+                top: 76px;
+                left: 0;
+                width: 100%;
+
+                padding: 20px 25px;
+
+                background: white;
+
+                flex-direction: column;
+                align-items: stretch;
+
+                box-shadow: 0 15px 30px rgba(0,0,0,.08);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            nav a {
+                padding: 12px 0;
+                border-bottom: 1px solid #f5e7ec;
+            }
+
+            .header-button {
+                text-align: center;
+                margin-top: 8px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                margin-top: 25px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .difference-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-box {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                height: 68px;
+            }
+
+            .header-container {
+                padding: 0 18px;
+            }
+
+            .logo-icon {
+                width: 38px;
+                height: 38px;
+                font-size: 19px;
+            }
+
+            .logo-text strong {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 125px 18px 65px;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            section {
+                padding: 70px 18px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .difference-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .beauty-card {
+                min-height: 390px;
+                border-radius: 190px 190px 25px 25px;
+            }
+
+            .floating-card {
+                left: 5px;
+                bottom: 20px;
+            }
+
+            .about-box {
+                min-height: 380px;
+            }
+
+            .about-main {
+                height: 330px;
+            }
+
+            .about-small {
+                padding: 20px;
+                height: 175px;
+            }
+
+            .about-small .number {
+                font-size: 42px;
+            }
+
+            .cta {
+                padding: 50px 18px;
+            }
+
+            .cta-box {
+                padding: 45px 25px;
+                border-radius: 25px;
+            }
+
+            .location-card {
+                padding: 28px;
+            }
+
+            .footer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .whatsapp {
+                width: 54px;
+                height: 54px;
+                right: 17px;
+                bottom: 17px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================================================
+         HEADER
+         ========================================================= -->
+
+    <header>
+
+        <div class="header-container">
+
+            <a href="#inicio" class="logo">
+
+                <div class="logo-icon">
+                    CM
+                </div>
+
+                <div class="logo-text">
+                    <strong>Carla Monique</strong>
+                    <span>Estética Avançada</span>
+                </div>
+
+            </a>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+            <nav id="nav">
+
+                <a href="#inicio">Início</a>
+
+                <a href="#sobre">Sobre</a>
+
+                <a href="#procedimentos">Procedimentos</a>
+
+                <a href="#localizacao">Localização</a>
+
+                <a href="#instagram">Instagram</a>
+
+                <a
+                    href="#"
+                    class="header-button"
+                    onclick="abrirWhatsApp(); return false;">
+                    Agendar avaliação
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        Estética Avançada • Bangu - RJ
+                    </div>
+
+                    <h1>
+                        Sua melhor versão começa com o
+                        <span>autocuidado.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Na Estética Carla Monique, cada procedimento é
+                        pensado de forma personalizada para realçar sua
+                        beleza natural, elevar sua autoestima e proporcionar
+                        mais confiança em cada detalhe.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#"
+                            class="btn btn-primary"
+                            onclick="abrirWhatsApp(); return false;">
+                            💬 Agendar atendimento
+                        </a>
+
+                        <a href="#procedimentos" class="btn btn-outline">
+                            Conhecer procedimentos
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="beauty-card">
+
+                        <div class="floating-card">
+
+                            <div class="floating-icon">
+                                ✦
+                            </div>
+
+                            <div>
+                                <strong>Protocolos personalizados</strong>
+                                <span>Cuidados pensados para você</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SOBRE
+             ===================================================== -->
+
+        <section class="about" id="sobre">
+
+            <div class="section-container">
+
+                <div class="about-grid">
+
+                    <div class="about-box">
+
+                        <div class="about-main"></div>
+
+                        <div class="about-small">
+
+                            <div class="number">
+                                12+
+                            </div>
+
+                            <p>
+                                Atendimento dedicado,
+                                cuidado e busca constante
+                                pela melhor experiência.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-content">
+
+                        <div class="section-label">
+                            Sobre o espaço
+                        </div>
+
+                        <h2 class="section-title">
+                            Beleza com cuidado,
+                            técnica e propósito.
+                        </h2>
+
+                        <p>
+                            A Estética Carla Monique oferece tratamentos
+                            faciais e corporais pensados para valorizar
+                            cada pessoa de maneira individual.
+                        </p>
+
+                        <p>
+                            Com formação em Estética e foco em protocolos
+                            personalizados, o atendimento busca unir
+                            conhecimento, tecnologia e cuidado para
+                            proporcionar resultados naturais e uma experiência
+                            acolhedora.
+                        </p>
+
+                        <ul class="about-list">
+
+                            <li>
+                                Estética Facial e Corporal
+                            </li>
+
+                            <li>
+                                Protocolos personalizados
+                            </li>
+
+                            <li>
+                                Atendimento individualizado
+                            </li>
+
+                            <li>
+                                Profissional graduada em Estética
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROCEDIMENTOS
+             ===================================================== -->
+
+        <section id="procedimentos">
+
+            <div class="section-container">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Tratamentos
+                    </div>
+
+                    <h2 class="section-title">
+                        Procedimentos para cuidar
+                        de você
+                    </h2>
+
+                    <p class="section-text">
+                        Conheça alguns dos procedimentos oferecidos
+                        pela Estética Carla Monique.
+                    </p>
+
+                </div>
+
+
+                <div class="services-grid">
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ✦
+                        </div>
+
+                        <h3>
+                            Estética Facial
+                        </h3>
+
+                        <p>
+                            Tratamentos desenvolvidos para cuidar,
+                            revitalizar e valorizar a aparência da pele.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ♡
+                        </div>
+
+                        <h3>
+                            Estética Corporal
+                        </h3>
+
+                        <p>
+                            Protocolos personalizados para cuidados
+                            corporais e bem-estar.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ✧
+                        </div>
+
+                        <h3>
+                            Harmonização Facial
+                        </h3>
+
+                        <p>
+                            Procedimentos voltados para equilíbrio,
+                            proporção e valorização da beleza facial.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ✨
+                        </div>
+
+                        <h3>
+                            Botox
+                        </h3>
+
+                        <p>
+                            Procedimento estético facial realizado
+                            de acordo com avaliação individual.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ◇
+                        </div>
+
+                        <h3>
+                            Limpeza de Pele
+                        </h3>
+
+                        <p>
+                            Cuidado profundo para auxiliar na renovação
+                            e aparência saudável da pele.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ♡
+                        </div>
+
+                        <h3>
+                            Bioestimulador de Colágeno
+                        </h3>
+
+                        <p>
+                            Tratamentos que estimulam a produção natural
+                            de colágeno, conforme indicação profissional.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ✦
+                        </div>
+
+                        <h3>
+                            Peelings
+                        </h3>
+
+                        <p>
+                            Protocolos para renovação da pele definidos
+                            de acordo com as necessidades individuais.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ✧
+                        </div>
+
+                        <h3>
+                            Skinbooster
+                        </h3>
+
+                        <p>
+                            Procedimentos focados em hidratação e
+                            qualidade da pele.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            ♡
+                        </div>
+
+                        <h3>
+                            Protocolos Personalizados
+                        </h3>
+
+                        <p>
+                            Avaliação individual para definir os cuidados
+                            mais adequados para cada objetivo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             DIFERENCIAIS
+             ===================================================== -->
+
+        <section class="differentials">
+
+            <div class="section-container">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Nosso propósito
+                    </div>
+
+                    <h2 class="section-title">
+                        Cuidar de você em
+                        cada detalhe
+                    </h2>
+
+                </div>
+
+
+                <div class="difference-grid">
+
+                    <div class="difference">
+
+                        <div class="difference-icon">
+                            💗
+                        </div>
+
+                        <strong>
+                            Atendimento personalizado
+                        </strong>
+
+                        <span>
+                            Cada pessoa possui necessidades
+                            diferentes.
+                        </span>
+
+                    </div>
+
+
+                    <div class="difference">
+
+                        <div class="difference-icon">
+                            ✨
+                        </div>
+
+                        <strong>
+                            Beleza natural
+                        </strong>
+
+                        <span>
+                            Valorização da sua beleza
+                            e características individuais.
+                        </span>
+
+                    </div>
+
+
+                    <div class="difference">
+
+                        <div class="difference-icon">
+                            ⚜️
+                        </div>
+
+                        <strong>
+                            Técnica e conhecimento
+                        </strong>
+
+                        <span>
+                            Profissional graduada em Estética.
+                        </span>
+
+                    </div>
+
+
+                    <div class="difference">
+
+                        <div class="difference-icon">
+                            ♡
+                        </div>
+
+                        <strong>
+                            Autocuidado
+                        </strong>
+
+                        <span>
+                            Um momento dedicado a você
+                            e ao seu bem-estar.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CTA
+             ===================================================== -->
+
+        <section class="cta">
+
+            <div class="cta-box">
+
+                <div>
+
+                    <h2>
+                        Pronta para cuidar
+                        de você?
+                    </h2>
+
+                    <p>
+                        Entre em contato para conhecer os procedimentos,
+                        tirar suas dúvidas e agendar seu atendimento.
+                    </p>
+
+                </div>
+
+                <a
+                    href="#"
+                    class="btn"
+                    onclick="abrirWhatsApp(); return false;">
+                    💬 Falar pelo WhatsApp
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             LOCALIZAÇÃO
+             ===================================================== -->
+
+        <section class="location" id="localizacao">
+
+            <div class="section-container">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Onde estamos
+                    </div>
+
+                    <h2 class="section-title">
+                        Venha nos conhecer
+                    </h2>
+
+                </div>
+
+
+                <div class="location-grid">
+
+                    <div class="location-card">
+
+                        <h3>
+                            Estética Carla Monique
+                        </h3>
+
+                        <p>
+                            Um espaço pensado para proporcionar
+                            cuidado, beleza e uma experiência
+                            especial durante o seu atendimento.
+                        </p>
+
+                        <div class="address">
+
+                            <div class="address-icon">
+                                📍
+                            </div>
+
+                            <p>
+                                <strong>Bangu - Rio de Janeiro, RJ</strong><br>
+                                Atendimento com horário agendado.
+                            </p>
+
+                        </div>
+
+                        <a
+                            href="https://www.google.com/maps/search/?api=1&query=Bangu%2C%20Rio%20de%20Janeiro%2C%20RJ"
+                            target="_blank"
+                            class="btn btn-outline">
+                            📍 Ver localização
+                        </a>
+
+                    </div>
+
+
+                    <div class="map-placeholder">
+
+                        <div>
+
+                            <strong>
+                                📍 Bangu - RJ
+                            </strong>
+
+                            <span>
+                                Estética Carla Monique
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             INSTAGRAM
+             ===================================================== -->
+
+        <section class="instagram" id="instagram">
+
+            <div class="instagram-box">
+
+                <div class="instagram-logo">
+                    ◎
+                </div>
+
+                <div class="section-label">
+                    Acompanhe nosso trabalho
+                </div>
+
+                <h2>
+                    Siga a Carla Monique
+                </h2>
+
+                <p>
+                    Acompanhe novidades, procedimentos, dicas de
+                    autocuidado e muito mais pelo Instagram.
+                </p>
+
+                <a
+                    href="https://www.instagram.com/carlamoniqueesteticarj/"
+                    target="_blank"
+                    class="btn btn-primary">
+                    📸 @carlamoniqueesteticarj
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <strong>
+                    Carla Monique
+                </strong>
+
+                <span>
+                    Estética Avançada
+                </span>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#inicio">
+                    Início
+                </a>
+
+                <a href="#procedimentos">
+                    Procedimentos
+                </a>
+
+                <a href="#localizacao">
+                    Localização
+                </a>
+
+                <a
+                    href="https://www.instagram.com/carlamoniqueesteticarj/"
+                    target="_blank">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Carla Monique Estética Avançada. Todos os direitos reservados.
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================================
+         WHATSAPP
+         ========================================================= -->
+
+    <a
+        href="#"
+        class="whatsapp"
+        aria-label="Falar pelo WhatsApp"
+        onclick="abrirWhatsApp(); return false;">
+        ☎
+    </a>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+         ========================================================= -->
+
+    <script>
+
+        // ========================================================
+        // CONFIGURAÇÃO DO WHATSAPP
+        // ========================================================
+
+        const telefone = "5521965781487";
+
+        const mensagem =
+            "Olá! Vi o site da Carla Monique Estética Avançada e gostaria de saber mais sobre os procedimentos e agendar um atendimento.";
+
+
+        function abrirWhatsApp() {
+
+            const url =
+                "https://wa.me/" +
+                telefone +
+                "?text=" +
+                encodeURIComponent(mensagem);
+
+            window.open(url, "_blank");
+
+        }
+
+
+        // ========================================================
+        // MENU MOBILE
+        // ========================================================
+
+        const menuBtn = document.getElementById("menuBtn");
+        const nav = document.getElementById("nav");
+
+        menuBtn.addEventListener("click", function () {
+
+            nav.classList.toggle("active");
+
+            if (nav.classList.contains("active")) {
+                menuBtn.innerHTML = "✕";
+            } else {
+                menuBtn.innerHTML = "☰";
+            }
+
+        });
+
+
+        // Fecha o menu ao clicar em algum link
+
+        document.querySelectorAll("nav a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                nav.classList.remove("active");
+                menuBtn.innerHTML = "☰";
+
+            });
+
+        });
+
+
+        // ========================================================
+        // ANIMAÇÃO DOS CARDS AO ENTRAREM NA TELA
+        // ========================================================
+
+        const cards =
+            document.querySelectorAll(".service-card, .difference");
+
+        const observer =
+            new IntersectionObserver(
+                function(entries) {
+
+                    entries.forEach(function(entry) {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.style.opacity = "1";
+                            entry.target.style.transform = "translateY(0)";
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+
+
+        cards.forEach(function(card) {
+
+            card.style.opacity = "0";
+            card.style.transform = "translateY(25px)";
+            card.style.transition = "opacity .6s ease, transform .6s ease";
+
+            observer.observe(card);
+
+        });
+
+
+        // ========================================================
+        // EVITA ZOOM POR DUPLO TOQUE EM ALGUNS DISPOSITIVOS
+        // ========================================================
+
+        let ultimoToque = 0;
+
+        document.addEventListener(
+            "touchend",
+            function(event) {
+
+                const agora = Date.now();
+
+                if (agora - ultimoToque <= 300) {
+                    event.preventDefault();
+                }
+
+                ultimoToque = agora;
+
+            },
+            {
+                passive: false
+            }
+        );
+
+    </script>
+
+</body>
+</html>
